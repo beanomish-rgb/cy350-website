@@ -1,0 +1,22 @@
+project:
+  type: website
+  resources:
+    - terminal.js
+website:
+  title: "Ben Guettler"
+  description: "Ben Guettler — USMA cadet exploring computer science, networks, and embedded systems."
+  navbar:
+    title: "BG / TERMINAL"
+    left:
+      - href: index.qmd
+        text: ~/home
+      - href: about.qmd
+        text: ~/about
+      - href: projects.qmd
+        text: ~/projects
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    toc: false
+    include-after-body: terminal.html

@@ -1,0 +1,24 @@
+﻿---
+title: "About Me"
+title-block-style: none
+---
+
+```{=html}
+<header class="page-intro"><p class="eyebrow">~/ABOUT / PROFILE.TXT</p><p class="prompt">ben@portfolio:~$ cat profile.txt</p><h1>The person<br>behind the terminal.</h1><p class="intro-summary">Computer science. Engineering. Leadership.</p></header>
+<section class="terminal-window"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><h2>profile.txt</h2><span>READ ONLY</span></div><div class="terminal-body profile-body"><p class="eyebrow">BEN GUETTLER</p><p>I am a cadet at the United States Military Academy studying Computer Science, with an interest in engineering and leadership.</p><p>My interests span computer networks, operating systems, software engineering, embedded systems, and aerospace technology.</p></div></section>
+```
+
+## Technical toolkit {.section-title}
+
+| Category | Skills |
+|---|---|
+| Programming | Python, C, Java |
+| Operating Systems | Linux, Windows |
+| Networking | TCP/IP, Routing, Wireshark |
+| Hardware | Raspberry Pi, Embedded Systems |
+| Development | Git, GitHub, VS Code |
+
+```{=html}
+<section class="offscreen"><p class="eyebrow">OUTSIDE THE TERMINAL</p><h2>Life beyond the code.</h2><p>Off screen, I enjoy volleyball, fitness, snowboarding, and working on engineering projects.</p><div class="tag-list"><span>VOLLEYBALL</span><span>FITNESS</span><span>SNOWBOARDING</span><span>ENGINEERING</span></div></section>
+<a class="terminal-button" href="projects.html">Explore my projects</a>
+```
