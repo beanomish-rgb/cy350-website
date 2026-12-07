@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "~/PROJECTS / WORKSPACEben@portfolio:~$ ls projects/Exploring systems.Building understanding.A look inside my technical projects and areas of study.\n● ● ●networks / READMENETWORK STACKCOMPUTER NETWORKSFrom packets to protocols.Development of a simulated network implementing multiple layers of the network stack.HOSTROUTERHOSTTopics exploredReliable data transferDynamic routingHTTP communicationLink-layer switchingNetwork security\n● ● ●operating-systems / READMESYSTEM INTERNALSOPERATING SYSTEMSBeneath the application.Exploration and implementation of operating system concepts, including virtual memory, synchronization, and file systems.VIRTUAL MEMORYSYNCHRONIZATIONFILE SYSTEMS\n● ● ●embedded-systems / READMEHARDWARE + SOFTWAREEMBEDDED SYSTEMSCode meets the physical world.Development of hardware and software systems for sensor integration, data acquisition, and data visualization.SENSORSDATA ACQUISITIONVISUALIZATION\nben@portfolio:~$ cd ~/home"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "~/ABOUT / PROFILE.TXTben@portfolio:~$ cat profile.txtComputer science. Engineering. Leadership."
+  },
+  {
+    "objectID": "about.html#technical-toolkit",
+    "href": "about.html#technical-toolkit",
+    "title": "About Me",
+    "section": "Technical toolkit",
+    "text": "Technical toolkit\n\n\n\nCategory\nSkills\n\n\n\n\nProgramming\nPython, C, Java\n\n\nOperating Systems\nLinux, Windows\n\n\nNetworking\nTCP/IP, Routing, Wireshark\n\n\nHardware\nRaspberry Pi, Embedded Systems\n\n\nDevelopment\nGit, GitHub, VS Code\n\n\n\nOUTSIDE THE TERMINALLife beyond the code.Off screen, I enjoy volleyball, fitness, snowboarding, and working on engineering projects.VOLLEYBALLFITNESSSNOWBOARDINGENGINEERING\nExplore my projects"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ben Guettler",
+    "section": "",
+    "text": "PERSONAL TERMINAL / BEN GUETTLER\nben@portfolio:~$ whoami▌\nBENGUETTLER.\nUSMA CADET / COMPUTER SCIENCE\nExploring the systems behind the screen.Networks, software, and the hardware that connects them.\nExplore projectsRead my profile\nCOMPUTER SCIENCE · TECHNOLOGY · LEADERSHIPSCROLL TO EXPLORE ↓\n\n\n● ● ●portfolio.shINTERACTIVE SHELL\n\nWelcome to my corner of the internet. Pick a command or type your own.\naboutprojectsskillshelp\n[ready] Type help for available commands.\nben@portfolio:~$RUN\nInteractive commands need JavaScript. Use the navigation links to explore the site.\n\n\nCURRENT AREAS OF INTERESTUnder the hood.\n\n[↔]Computer networksPackets, protocols, and the connections that make systems work.OPEN / NETWORKS\n[&gt;_]Operating systemsMemory, synchronization, and the foundations beneath our software.OPEN / SYSTEMS\n[⊞]Embedded systemsWhere code meets hardware, sensors, and the physical world.OPEN / EMBEDDED\n\nben@portfolio:~$ always learning_"
+  }
+]
