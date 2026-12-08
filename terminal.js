@@ -107,7 +107,7 @@
     switch (command) {
       case 'help': print('about     Read my background\nprojects  Explore my technical work\nskills    View my toolkit\nwhoami    Identify the operator\nclear     Clear this terminal\nsecret    A little something extra\n\nUse ↑ / ↓ for command history.'); break;
       case 'about': print('USMA cadet studying Computer Science. Interested in engineering, technology, and leadership.', 'about.html', 'Open profile'); break;
-      case 'projects': print('Workspace: computer networks / operating systems / embedded systems.', 'projects.html', 'Open projects'); break;
+      case 'projects': print('Workspace: SPEAR-THOR / computer networks / operating systems / embedded systems.', 'projects.html', 'Open projects'); break;
       case 'skills': print('Programming: Python, C, Java\nSystems: Linux, Windows\nNetworking: TCP/IP, Routing, Wireshark\nHardware: Raspberry Pi, Embedded Systems\nTools: Git, GitHub, VS Code'); break;
       case 'whoami': print('Ben Guettler\nUSMA Cadet / Computer Science\nOff screen: volleyball, fitness, snowboarding.'); break;
       case 'clear': output.replaceChildren(); break;
