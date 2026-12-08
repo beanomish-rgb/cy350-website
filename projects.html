@@ -143,6 +143,20 @@ ul.task-list li input[type="checkbox"] {
 
 
 <header class="page-intro"><p class="eyebrow">~/PROJECTS / WORKSPACE</p><p class="prompt">ben@portfolio:~$ ls projects/</p><h1>Exploring systems.<br>Building understanding.</h1><p class="intro-summary">A look inside my technical projects and areas of study.</p></header>
+<section class="terminal-window project-window" id="spear-thor" aria-labelledby="spear-thor-title">
+<div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><h2 class="anchored">spear-thor / README</h2><span>CAPSTONE PROJECT</span></div>
+<div class="terminal-body">
+<p class="eyebrow">SPEAR-THOR / PAYLOAD DEVELOPMENT</p>
+<h2 id="spear-thor-title" class="anchored">Payloads we built. Software we programmed.</h2>
+<p>As part of the SPEAR-THOR capstone team, I helped create and program payloads, bringing hardware and software together in a hands-on engineering project.</p>
+<p>The project also includes the SPEAR Flight Visualization &amp; Telemetry System: software for importing CSV telemetry, replaying simulated flights, and viewing synchronized altitude, velocity, acceleration, and rocket attitude data.</p>
+<div class="tag-list"><span>PAYLOAD DEVELOPMENT</span><span>PROGRAMMING</span><span>FLIGHT DATA</span><span>VISUALIZATION</span></div>
+<div class="payload-gallery" aria-label="Payload photographs">
+<!-- Replace each blank payload-photo div with an img using the same class and descriptive alt text when photographs are ready. -->
+<figure class="figure"><div class="payload-photo" role="img" aria-label="Blank space reserved for the first payload photograph"></div><figcaption>PAYLOAD / PHOTO 01 <span>Photograph coming soon</span></figcaption></figure>
+<figure class="figure"><div class="payload-photo" role="img" aria-label="Blank space reserved for the second payload photograph"></div><figcaption>PAYLOAD / PHOTO 02 <span>Photograph coming soon</span></figcaption></figure>
+</div>
+</div></section>
 <section class="terminal-window project-window" id="networks"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><h2 class="anchored">networks / README</h2><span>NETWORK STACK</span></div><div class="terminal-body"><p class="eyebrow">COMPUTER NETWORKS</p><h2 class="anchored">From packets to protocols.</h2><p>Development of a simulated network implementing multiple layers of the network stack.</p><div class="packet-path" aria-label="Illustrative network path"><span>HOST</span><i aria-hidden="true"></i><span>ROUTER</span><i aria-hidden="true"></i><span>HOST</span></div><h3 class="anchored">Topics explored</h3><ul class="topic-list"><li>Reliable data transfer</li><li>Dynamic routing</li><li>HTTP communication</li><li>Link-layer switching</li><li>Network security</li></ul></div></section>
 <section class="terminal-window project-window" id="systems"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><h2 class="anchored">operating-systems / README</h2><span>SYSTEM INTERNALS</span></div><div class="terminal-body"><p class="eyebrow">OPERATING SYSTEMS</p><h2 class="anchored">Beneath the application.</h2><p>Exploration and implementation of operating system concepts, including virtual memory, synchronization, and file systems.</p><div class="tag-list"><span>VIRTUAL MEMORY</span><span>SYNCHRONIZATION</span><span>FILE SYSTEMS</span></div></div></section>
 <section class="terminal-window project-window" id="embedded"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><h2 class="anchored">embedded-systems / README</h2><span>HARDWARE + SOFTWARE</span></div><div class="terminal-body"><p class="eyebrow">EMBEDDED SYSTEMS</p><h2 class="anchored">Code meets the physical world.</h2><p>Development of hardware and software systems for sensor integration, data acquisition, and data visualization.</p><div class="tag-list"><span>SENSORS</span><span>DATA ACQUISITION</span><span>VISUALIZATION</span></div></div></section>
@@ -230,7 +244,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/beanomish-rgb\.github\.io\/cy350-website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
